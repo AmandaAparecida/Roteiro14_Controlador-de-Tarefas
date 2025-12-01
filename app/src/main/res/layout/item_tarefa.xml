@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="12dp"
+    android:background="?attr/selectableItemBackground">
+
+    <!-- Descrição da tarefa -->
+    <TextView
+        android:id="@+id/txtDescricao"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Descrição da tarefa"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:textColor="@color/black" />
+
+    <!-- Nome do responsável -->
+    <TextView
+        android:id="@+id/txtResponsavel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Responsável"
+        android:textSize="15sp"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/black" />
+
+    <!-- Barra de Progresso da tarefa -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="8dp"
+        android:max="100"
+        android:progress="0"
+        android:layout_marginTop="10dp"
+        android:progressTint="@color/black"
+        android:backgroundTint="#167C16" />
+
+</LinearLayout>

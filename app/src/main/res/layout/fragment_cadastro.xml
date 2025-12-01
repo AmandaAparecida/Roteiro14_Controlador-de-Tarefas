@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Descrição da Tarefa -->
+    <EditText
+        android:id="@+id/edtDescricao"
+        android:hint="Descrição da Tarefa"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black" />
+
+    <!-- Nome do Responsável -->
+    <EditText
+        android:id="@+id/edtResponsavel"
+        android:hint="Responsável"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black" />
+
+    <!-- Título da porcentagem + valor atual -->
+    <TextView
+        android:id="@+id/txtStatusPercentual"
+        android:text="Status: 0%"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <!-- Barra de porcentagem -->
+    <SeekBar
+        android:id="@+id/seekStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="100" />
+
+    <!-- Botão de salvar -->
+    <Button
+        android:id="@+id/btnSalvar"
+        android:text="Salvar Tarefa"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:textColor="@color/white" />
+
+</LinearLayout>
